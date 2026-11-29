@@ -12,7 +12,7 @@ Public `0.x` release. `dz-gate` stands in front of a developer's app, identifies
 
 Public and MIT licensed since 2026-11-11. Version `0.x`, strict semantic versioning: a minor release can change a default and says so in the [changelog](CHANGELOG.md) (0.2.0 changed the default of request path logging, see `ops.log_path`).
 
-Builds are on [GitHub releases](https://github.com/datazen-vn/datazen-gate/releases) and at [docs.datazen.vn/tai-ve](https://docs.datazen.vn/tai-ve/); check each file against `SHA256SUMS` before you run it. Two modes: reverse proxy (default) and forward-auth for the Caddy, Traefik or nginx you already run ([docs/forward-auth.md](docs/forward-auth.md)).
+Builds are on [GitHub releases](https://github.com/datazen-vn/datazen-gate/releases) and at [help.datazen.vn/tai-ve](https://help.datazen.vn/tai-ve/); check each file against `SHA256SUMS` before you run it. Two modes: reverse proxy (default) and forward-auth for the Caddy, Traefik or nginx you already run ([docs/forward-auth.md](docs/forward-auth.md)).
 
 ## Quick start
 
